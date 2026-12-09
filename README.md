@@ -1,6 +1,6 @@
 <img src="assets/hero.png" width="100%" alt="Bahaa Mahmoud — UI/UX Developer" />
 
-## `01 — CONNECT.exe`
+<h2><samp>01 — CONNECT.exe</samp></h2>
 
 <p>
   <a href="https://bahaamahmoud.space"><img src="assets/connect/portfolio.svg" alt="Portfolio" /></a>
@@ -14,16 +14,16 @@
   <a href="https://www.facebook.com/bahaa.aboelshekh.1/"><img src="assets/connect/facebook.svg" alt="Facebook" /></a>
 </p>
 
-## `02 — ABOUT_ME.exe`
+<h2><samp>02 — ABOUT_ME.exe</samp></h2>
 
-<p>
-  <img src="assets/about-editor.svg" width="454" alt="about.js — Bahaa Mahmoud, UI/UX Designer &amp; Developer with 3+ years of experience, based in Saudi Arabia. Education: Information Technology. Focus: product design, design systems, and web development. Approach: Design to Code. Open to opportunities." />
-  <img src="assets/about-me.png" width="214" alt="Halftone artwork of Bahaa working at a laptop" />
-</p>
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/about-mobile.png" />
+  <img src="assets/about-desktop.png" width="100%" alt="about.js — Bahaa Mahmoud, UI/UX Designer &amp; Developer with 3+ years of experience, based in Saudi Arabia. Education: Information Technology. Focus: product design, design systems, and web development. Approach: Design to Code. Open to opportunities. Halftone artwork of Bahaa working at a laptop." />
+</picture>
 
 `> Design with purpose. Develop with precision._`
 
-## `03 — TOOLKIT.exe`
+<h2><samp>03 — TOOLKIT.exe</samp></h2>
 
 ### Design Environment
 
@@ -58,7 +58,7 @@
   <img src="assets/toolkit/cloudflare.svg" alt="Cloudflare" />
 </p>
 
-## `04 — SELECTED_WORK.exe`
+<h2><samp>04 — SELECTED_WORK.exe</samp></h2>
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
@@ -72,7 +72,7 @@
 | **Takamol** | Corporate website | [Visit](https://takamol-eg.com/) |
 | **Workout Tracker** | Fitness & workout management application | [Visit](https://gym.bahaamahmoud.space/) |
 
-## `05 — TRAINING.exe`
+<h2><samp>05 — TRAINING.exe</samp></h2>
 
 - B.Sc. in Information Technology
 - UI/UX Development — ITI
@@ -83,9 +83,5 @@
 - Usability Testing — LinkedIn Learning
 
 ---
-
-<p align="center">
-  <img src="assets/portrait.png" width="120" alt="Monochrome halftone portrait of Bahaa Mahmoud" />
-</p>
 
 <img src="assets/footer.png" width="100%" alt="Session completed. Thanks for visiting." />
