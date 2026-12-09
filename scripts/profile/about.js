@@ -2,13 +2,15 @@ const bahaa = {
   name: "Bahaa Mahmoud",
   role: "UI/UX Designer & Developer",
   experience: "3+ years",
-  location: "Saudi Arabia",
-  education: "Information Technology",
+  basedIn: "Saudi Arabia",
+  education: "B.Sc. Information Technology",
   focus: [
     "Product Design",
+    "User Experience",
     "Design Systems",
     "Web Development"
   ],
-  approach: "Design to Code",
-  availability: "Open to opportunities"
+  mindset: "Designer who builds",
+  approach: "From concept to code",
+  philosophy: "Less, but better"
 };

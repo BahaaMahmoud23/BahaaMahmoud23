@@ -17,11 +17,11 @@
 <h2><samp>02 — ABOUT_ME.exe</samp></h2>
 
 <picture>
-  <source media="(max-width: 767px)" srcset="assets/about-mobile.png" />
-  <img src="assets/about-desktop.png" width="100%" alt="about.js — Bahaa Mahmoud, UI/UX Designer &amp; Developer with 3+ years of experience, based in Saudi Arabia. Education: Information Technology. Focus: product design, design systems, and web development. Approach: Design to Code. Open to opportunities. Halftone artwork of Bahaa working at a laptop." />
+  <source media="(max-width: 767px)" srcset="assets/about-mobile-v2.png" />
+  <img src="assets/about-desktop-v2.png" width="100%" alt="about.js — Bahaa Mahmoud, UI/UX Designer &amp; Developer with 3+ years of experience, based in Saudi Arabia. Education: B.Sc. Information Technology. Focus: product design, user experience, design systems, and web development. Mindset: Designer who builds. Approach: From concept to code. Philosophy: Less, but better. Halftone artwork of Bahaa working at a laptop." />
 </picture>
 
-`> Design with purpose. Develop with precision._`
+`> Think like a designer. Build like a developer._`
 
 <h2><samp>03 — TOOLKIT.exe</samp></h2>
 

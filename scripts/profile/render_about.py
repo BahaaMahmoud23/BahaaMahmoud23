@@ -28,8 +28,9 @@ def render(filename, *, stacked):
             (art_width * SCALE, art_height * SCALE), Image.Resampling.LANCZOS
         )
 
-    editor_height = 58 + len(lines) * leading if stacked else art_height
-    height = editor_height + gap + art_height if stacked else art_height
+    last_baseline = 62 + (len(lines) - 1) * leading
+    editor_height = 58 + len(lines) * leading if stacked else max(art_height, last_baseline + 30)
+    height = editor_height + gap + art_height if stacked else editor_height
     canvas = Image.new("RGB", (width * SCALE, height * SCALE), BACKGROUND)
     artwork_position = (0, editor_height + gap) if stacked else (editor_width + gap, 0)
     canvas.paste(artwork, tuple(value * SCALE for value in artwork_position))
@@ -70,7 +71,8 @@ def render(filename, *, stacked):
     advance = code_font.getlength(" ") / SCALE
     for number, code in enumerate(lines, 1):
         y = 62 + (number - 1) * leading
-        if left_padding + len(code) * advance > editor_width - 14 or y + 8 >= editor_height:
+        _, top, right, bottom = code_font.getbbox(code, anchor="ls")
+        if left_padding + right / SCALE >= editor_width - 1 or y + bottom / SCALE >= editor_height - 1 or y + top / SCALE <= 35:
             raise ValueError(f"{filename}: line {number} exceeds the code area")
         label(11 if stacked else 19, y, f"{number:02}", SECONDARY, number_font)
         x = left_padding
@@ -83,5 +85,5 @@ def render(filename, *, stacked):
 
 
 if __name__ == "__main__":
-    render("about-desktop.png", stacked=False)
-    render("about-mobile.png", stacked=True)
+    render("about-desktop-v2.png", stacked=False)
+    render("about-mobile-v2.png", stacked=True)
