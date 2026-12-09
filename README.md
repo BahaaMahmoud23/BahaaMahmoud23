@@ -1,17 +1,17 @@
-<img src="assets/hero.png" width="100%" alt="Bahaa Mahmoud — UI/UX Developer" />
+<img src="assets/hero-dark.png" width="100%" alt="Bahaa Mahmoud — UI/UX Developer" />
 
 <h2><samp>01 — CONNECT.exe</samp></h2>
 
 <p>
-  <a href="https://bahaamahmoud.space"><img src="assets/connect/portfolio.svg" alt="Portfolio" /></a>
-  <a href="https://www.behance.net/bahaamahmoud2"><img src="assets/connect/behance.svg" alt="Behance" /></a>
+  <a href="https://bahaamahmoud.space"><img src="assets/connect-dark/portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://www.behance.net/bahaamahmoud2"><img src="assets/connect-dark/behance.svg" alt="Behance" /></a>
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/bahaa-mahmoud-242989218/"><img src="assets/connect/linkedin.svg" alt="LinkedIn" /></a>
-  <a href="mailto:bo7aama5moud@gmail.com"><img src="assets/connect/email.svg" alt="Email" /></a>
-  <a href="https://www.instagram.com/bahaa.mahmoud23/"><img src="assets/connect/instagram.svg" alt="Instagram" /></a>
-  <a href="https://www.facebook.com/bahaa.aboelshekh.1/"><img src="assets/connect/facebook.svg" alt="Facebook" /></a>
+  <a href="https://www.linkedin.com/in/bahaa-mahmoud-242989218/"><img src="assets/connect-dark/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:bo7aama5moud@gmail.com"><img src="assets/connect-dark/email.svg" alt="Email" /></a>
+  <a href="https://www.instagram.com/bahaa.mahmoud23/"><img src="assets/connect-dark/instagram.svg" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/bahaa.aboelshekh.1/"><img src="assets/connect-dark/facebook.svg" alt="Facebook" /></a>
 </p>
 
 <h2><samp>02 — ABOUT_ME.exe</samp></h2>
@@ -28,34 +28,34 @@
 ### Design Environment
 
 <p>
-  <img src="assets/toolkit/figma.svg" alt="Figma" />
-  <img src="assets/toolkit/figjam.svg" alt="FigJam" />
-  <img src="assets/toolkit/framer.svg" alt="Framer" />
-  <img src="assets/toolkit/adobephotoshop.svg" alt="Adobe Photoshop" />
-  <img src="assets/toolkit/adobeillustrator.svg" alt="Adobe Illustrator" />
+  <img src="assets/toolkit-dark/figma.svg" alt="Figma" />
+  <img src="assets/toolkit-dark/figjam.svg" alt="FigJam" />
+  <img src="assets/toolkit-dark/framer.svg" alt="Framer" />
+  <img src="assets/toolkit-dark/adobephotoshop.svg" alt="Adobe Photoshop" />
+  <img src="assets/toolkit-dark/adobeillustrator.svg" alt="Adobe Illustrator" />
 </p>
 
 ### Frontend
 
 <p>
-  <img src="assets/toolkit/html5.svg" alt="HTML5" />
-  <img src="assets/toolkit/css.svg" alt="CSS" />
-  <img src="assets/toolkit/javascript.svg" alt="JavaScript" />
-  <img src="assets/toolkit/typescript.svg" alt="TypeScript" />
-  <img src="assets/toolkit/react.svg" alt="React" />
-  <img src="assets/toolkit/nextdotjs.svg" alt="Next.js" />
-  <img src="assets/toolkit/angular.svg" alt="Angular" />
-  <img src="assets/toolkit/tailwindcss.svg" alt="Tailwind CSS" />
+  <img src="assets/toolkit-dark/html5.svg" alt="HTML5" />
+  <img src="assets/toolkit-dark/css.svg" alt="CSS" />
+  <img src="assets/toolkit-dark/javascript.svg" alt="JavaScript" />
+  <img src="assets/toolkit-dark/typescript.svg" alt="TypeScript" />
+  <img src="assets/toolkit-dark/react.svg" alt="React" />
+  <img src="assets/toolkit-dark/nextdotjs.svg" alt="Next.js" />
+  <img src="assets/toolkit-dark/angular.svg" alt="Angular" />
+  <img src="assets/toolkit-dark/tailwindcss.svg" alt="Tailwind CSS" />
 </p>
 
 ### Tools & Infrastructure
 
 <p>
-  <img src="assets/toolkit/git.svg" alt="Git" />
-  <img src="assets/toolkit/github.svg" alt="GitHub" />
-  <img src="assets/toolkit/vscode.svg" alt="VS Code" />
-  <img src="assets/toolkit/vercel.svg" alt="Vercel" />
-  <img src="assets/toolkit/cloudflare.svg" alt="Cloudflare" />
+  <img src="assets/toolkit-dark/git.svg" alt="Git" />
+  <img src="assets/toolkit-dark/github.svg" alt="GitHub" />
+  <img src="assets/toolkit-dark/vscode.svg" alt="VS Code" />
+  <img src="assets/toolkit-dark/vercel.svg" alt="Vercel" />
+  <img src="assets/toolkit-dark/cloudflare.svg" alt="Cloudflare" />
 </p>
 
 <h2><samp>04 — SELECTED_WORK.exe</samp></h2>
@@ -84,4 +84,4 @@
 
 ---
 
-<img src="assets/footer.png" width="100%" alt="Session completed. Thanks for visiting." />
+<img src="assets/footer-dark.png" width="100%" alt="Session completed. Thanks for visiting." />
