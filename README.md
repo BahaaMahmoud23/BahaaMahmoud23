@@ -1,63 +1,64 @@
+<img src="assets/hero.png" width="100%" alt="Bahaa Mahmoud — UI/UX Developer" />
 
-<div align="center">
+## `01 — CONNECT.exe`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=24292e&height=180&section=header&text=Bahaa%20Mahmoud&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%"/>
-
-# UI/UX Designer & Developer
-
-**Designing with purpose. Building with precision.**
-
-I bridge the gap between design and technology, creating intuitive, scalable, and meaningful digital experiences.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bahaamahmoud.space)
-[![Behance](https://img.shields.io/badge/Behance-18181B?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/bahaamahmoud2)
-[![Email](https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bo7aama5moud@gmail.com)
-
-</div>
-
----
-
-## 01 — About Me
-
-I'm a UI/UX Designer & Developer based in Saudi Arabia, passionate about creating digital products that balance user needs, business goals, and technical feasibility.
-
-- Product Design & User Experience
-- User Research & Usability Testing
-- Design Systems & Component Libraries
-- Responsive Web Development
-- SaaS Platforms & Dashboards
-- Arabic & RTL Digital Experiences
-
-I enjoy turning complex problems into simple, functional, and visually refined experiences.
-
----
-
-## 02 — Design Toolkit
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" />
-  <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" width="48" height="48" alt="Framer" />
+<p>
+  <a href="https://bahaamahmoud.space"><img src="assets/connect/portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://www.behance.net/bahaamahmoud2"><img src="assets/connect/behance.svg" alt="Behance" /></a>
 </p>
 
-**Core Design Skills**
+<p>
+  <a href="https://www.linkedin.com/in/bahaa-mahmoud-242989218/"><img src="assets/connect/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:bo7aama5moud@gmail.com"><img src="assets/connect/email.svg" alt="Email" /></a>
+  <a href="https://www.instagram.com/bahaa.mahmoud23/"><img src="assets/connect/instagram.svg" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/bahaa.aboelshekh.1/"><img src="assets/connect/facebook.svg" alt="Facebook" /></a>
+</p>
 
-`UX Research` `Product Strategy` `Wireframing` `Prototyping` `Design Systems` `Usability Testing` `Accessibility` `Interaction Design`
+## `02 — ABOUT_ME.exe`
 
----
+<p>
+  <img src="assets/about-editor.svg" width="454" alt="about.js — Bahaa Mahmoud, UI/UX Designer &amp; Developer with 3+ years of experience, based in Saudi Arabia. Education: Information Technology. Focus: product design, design systems, and web development. Approach: Design to Code. Open to opportunities." />
+  <img src="assets/about-me.png" width="214" alt="Halftone artwork of Bahaa working at a laptop" />
+</p>
 
-## 03 — Development Stack
+`> Design with purpose. Develop with precision._`
 
-### Frontend Development
+## `03 — TOOLKIT.exe`
 
-[![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind&theme=dark)](https://skillicons.dev)
+### Design Environment
+
+<p>
+  <img src="assets/toolkit/figma.svg" alt="Figma" />
+  <img src="assets/toolkit/figjam.svg" alt="FigJam" />
+  <img src="assets/toolkit/framer.svg" alt="Framer" />
+  <img src="assets/toolkit/adobephotoshop.svg" alt="Adobe Photoshop" />
+  <img src="assets/toolkit/adobeillustrator.svg" alt="Adobe Illustrator" />
+</p>
+
+### Frontend
+
+<p>
+  <img src="assets/toolkit/html5.svg" alt="HTML5" />
+  <img src="assets/toolkit/css.svg" alt="CSS" />
+  <img src="assets/toolkit/javascript.svg" alt="JavaScript" />
+  <img src="assets/toolkit/typescript.svg" alt="TypeScript" />
+  <img src="assets/toolkit/react.svg" alt="React" />
+  <img src="assets/toolkit/nextdotjs.svg" alt="Next.js" />
+  <img src="assets/toolkit/angular.svg" alt="Angular" />
+  <img src="assets/toolkit/tailwindcss.svg" alt="Tailwind CSS" />
+</p>
 
 ### Tools & Infrastructure
 
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode,vercel,cloudflare&theme=dark)](https://skillicons.dev)
+<p>
+  <img src="assets/toolkit/git.svg" alt="Git" />
+  <img src="assets/toolkit/github.svg" alt="GitHub" />
+  <img src="assets/toolkit/vscode.svg" alt="VS Code" />
+  <img src="assets/toolkit/vercel.svg" alt="Vercel" />
+  <img src="assets/toolkit/cloudflare.svg" alt="Cloudflare" />
+</p>
 
----
-
-## 04 — Selected Projects
+## `04 — SELECTED_WORK.exe`
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
@@ -71,9 +72,7 @@ I enjoy turning complex problems into simple, functional, and visually refined e
 | **Takamol** | Corporate website | [Visit](https://takamol-eg.com/) |
 | **Workout Tracker** | Fitness & workout management application | [Visit](https://gym.bahaamahmoud.space/) |
 
----
-
-## 05 — Professional Development
+## `05 — TRAINING.exe`
 
 - B.Sc. in Information Technology
 - UI/UX Development — ITI
@@ -85,40 +84,8 @@ I enjoy turning complex problems into simple, functional, and visually refined e
 
 ---
 
-## 06 — GitHub Analytics
+<p align="center">
+  <img src="assets/portrait.png" width="120" alt="Monochrome halftone portrait of Bahaa Mahmoud" />
+</p>
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=BahaaMahmoud23&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BahaaMahmoud23&layout=compact&theme=transparent&hide_border=true" />
-
-<img width="98%" src="https://streak-stats.demolab.com?user=BahaaMahmoud23&theme=transparent&hide_border=true" />
-
-</div>
-
----
-
-## 07 — Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=BahaaMahmoud23&theme=github-compact&hide_border=true&area=true" />
-
-</div>
-
----
-
-<div align="center">
-
-### Let's build something meaningful.
-
-Open to collaboration, product design, and development opportunities.
-
-[**Explore My Portfolio →**](https://bahaamahmoud.space)
-
-![Profile Views](https://komarev.com/ghpvc/?username=BahaaMahmoud23&color=24292e&style=flat-square&label=Profile+Views)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=24292e&height=100&section=footer" width="100%"/>
-
-</div>
+<img src="assets/footer.png" width="100%" alt="Session completed. Thanks for visiting." />
